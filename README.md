@@ -1,7 +1,15 @@
-# 🎮 UIT: Guided by Memories  
-*A UIT Story*
+![UIT](https://img.shields.io/badge/from-UIT%20VNUHCM-blue?style=for-the-badge&link=https%3A%2F%2Fwww.uit.edu.vn%2F)
 
----
+GUIDED BY MEMORIES: A STORY OF UIT
+
+**Contributors**:
+
+- Leader: Do Thuy Bao Tram - 25521876 - [Github](https://github.com/rraa00)
+- Member: Tran Diem Quynh - 25521565 - [Github](https://github.com/dquynh123)
+- Member: Le Tran Thao My - 25521146 - [Github](https://github.com/Simeem-UIT)
+- Member: Cao Thi Thanh Truc - 25521945 - [Github](https://github.com/ttruc1521)
+
+**Description**:
 
 ## 📌 Overview
 **UIT: Guided by Memories** is a web-based narrative game developed for the UIT Dev Game competition, celebrating the 20th anniversary of the University of Information Technology (UIT).
@@ -43,37 +51,3 @@ Each building unlocks after completing its mini-game.
 
 - **Tòa C – Quiz Game**  
   Answer questions related to UIT and its 20-year history.
-
----
-
-## 🛠️ Tech Stack
-- HTML, CSS, JavaScript (or React)
-- Web-based platform
-- 2D graphics & audio assets
-
----
-
-## 👥 Team
-
-| Member | Role | Responsibilities |
-|-------|------|------------------|
-| Lê Trần Thảo My | Artist | Graphics, UI, audio |
-| Cao Thị Thanh Trúc | Core Dev | System, Tòa C & D |
-| Đỗ Thụy Bảo Trâm | Logic Dev | Tòa E & B |
-| Trần Diễm Quỳnh | Narrative Dev | Tòa A, story, integration |
-
----
-
-## 📅 Timeline
-
-| Phase | Time |
-|------|------|
-| Idea Submission | 05/04 – 20/04 |
-| Development | 20/04 – 15/05 |
-| Submission | 15/05 – 20/05 |
-| Evaluation | 20/05 – 22/05 |
-| Results | 22/05 – 25/05 |
-| Exhibition | 25/05 – 29/05 |
-
----
-
