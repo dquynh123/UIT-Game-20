@@ -6,7 +6,7 @@
 
 - Leader: Do Thuy Bao Tram - 25521876 - [Github](https://github.com/rraa00)
 - Member: Tran Diem Quynh - 25521565 - [Github](https://github.com/dquynh123)
-- Member: Le Tran Thao My - 25521146 - [Github](https://github.com/Simeem-UIT)
+- Member: Le Tran Thao My - 25521146 - [Github](https://github.com/Mie-UIT)
 - Member: Cao Thi Thanh Truc - 25521945 - [Github](https://github.com/ttruc1521)
 
 **Description**:
