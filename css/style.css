@@ -91,7 +91,8 @@ body { margin: 0; padding: 0; overflow: hidden; }
 .hidden { display: none !important; }
 
 /* MÀN HÌNH CHÍNH & NHẬP TÊN */
-#main-menu { background-image: url('../assets/images/menu.webp'); }
+/*#main-menu { background-image: url('../assets/images/menu.webp'); }*/
+#main-menu { background-image: url('../assets/images/toaC.png'); }
 .game-title-img { width: 30%; margin-bottom: 20px; animation: floating 3s ease-in-out infinite; }
 #main-start-btn { background: none; border: none; cursor: pointer; padding: 0; }
 #main-start-btn img { width: 280px; transition: transform 0.3s ease; }
